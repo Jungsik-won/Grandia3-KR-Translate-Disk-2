@@ -1,14 +1,16 @@
-# Grandia3-KR-Translate-Disc-2<div align="center">
+# Grandia3-KR-Translate-Disk-2
 
-<img src="https://raw.githubusercontent.com/Jungsik-won/Grandia3-KR-Translate-Disc-1/main/docs/assets/grandia3-korean-banner.svg" alt="Grandia III Korean Translation Project" width="860">
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Jungsik-won/Grandia3-KR-Translate-Disk-1/main/docs/assets/grandia3-korean-banner.svg" alt="Grandia III Korean Translation Project" width="860">
 
 # Grandia III 한국어 패치 — Disc 2
 
 **PlayStation 2 일본판 『그란디아 III』 비공식 한국어화 프로젝트**
 
-[![Latest Release](https://img.shields.io/github/v/release/Jungsik-won/Grandia3-KR-Translate-Disc-2?display_name=tag&label=Latest%20Release&color=6f42c1)](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/releases)
-[![Disc 2](https://img.shields.io/badge/Target-Disc%202-2ea44f)](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/releases/tag/disc2-20260914)
-[![Download Xdelta](https://img.shields.io/badge/Download-Xdelta%20Patch-0969da)](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/releases/download/disc2-20260914/Grandia3_KR_Disc2_20260914.xdelta)
+[![Latest Release](https://img.shields.io/github/v/release/Jungsik-won/Grandia3-KR-Translate-Disk-2?display_name=tag&label=Latest%20Release&color=6f42c1)](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/releases)
+[![Disc 2](https://img.shields.io/badge/Target-Disc%202-2ea44f)](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/releases/tag/v1.1.0)
+[![Download Xdelta](https://img.shields.io/badge/Download-Xdelta%20Patch-0969da)](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/releases/download/v1.1.0/Grandia3_KR_Disc2_v1.1.0.xdelta)
 
 </div>
 
@@ -32,21 +34,22 @@ Disc 1 패치와 분리해 관리하므로, Disc 2를 패치할 때는 반드시
 
 | 항목 | 내용 |
 | --- | --- |
-| 릴리스 | [disc2-20260914](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/releases/tag/disc2-20260914) |
-| 패치 파일 | `Grandia3_KR_Disc2_20260914.xdelta` |
-| 패치 크기 | 1,930,316,788 bytes |
+| 릴리스 | [v1.1.0](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/releases/tag/v1.1.0) |
+| 패치 파일 | `Grandia3_KR_Disc2_v1.1.0.xdelta` |
+| 패치 크기 | 약 1.8 GB (GitHub 릴리스 표시 기준) |
+| 패치 SHA-256 | `e7531a77dd7a7ed76bd9a086b17caa484f7e92e1a0cc9f7b066c8814e784abe7` |
 | 원본 | `Grandia III (Japan) (Disc 2).iso` |
 | 원본 크기 | 4,449,107,968 bytes |
 | 원본 SHA-256 | `68d2eb9dc03288c91fcd943c437390f41b10ecff7f61558665695dc5140a057d` |
-| 결과 ISO SHA-256 | `e8565a7b35a939c9a0be653dc4c71fecaede95ee05bd29e98a5b75eba77a5cd8` |
+| 결과 ISO SHA-256 | `b3570b80856fcdfee512b06070c02bcedf0e82a6b7898a64e60ccca5b8170fa4` |
 
 ### 다운로드
 
 <div align="center">
 
-### [⬇️ Disc 2 Xdelta 패치 다운로드](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/releases/download/disc2-20260914/Grandia3_KR_Disc2_20260914.xdelta)
+### [⬇️ Disc 2 Xdelta 패치 다운로드](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/releases/download/v1.1.0/Grandia3_KR_Disc2_v1.1.0.xdelta)
 
-[릴리스 페이지에서 README·체크섬·매니페스트 받기](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/releases/tag/disc2-20260914)
+[릴리스 페이지에서 README·체크섬·매니페스트 받기](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/releases/tag/v1.1.0)
 
 </div>
 
@@ -65,31 +68,31 @@ Disc 1 패치와 분리해 관리하므로, Disc 2를 패치할 때는 반드시
 2. 아래 SHA-256과 일치하는 일본판 Disc 2 원본 ISO를 준비합니다.
 3. `xdelta3`가 설치된 폴더에서 다음 명령을 실행합니다.
 
-<pre><code>xdelta3 -d -s "Grandia III (Japan) (Disc 2).iso" "Grandia3_KR_Disc2_20260914.xdelta" "Grandia3_KR_Disc2_Final_20260914.iso"</code></pre>
+<pre><code>xdelta3 -d -s "Grandia III (Japan) (Disc 2).iso" "Grandia3_KR_Disc2_v1.1.0.xdelta" "Grandia3_KR_Disc2_v1.1.0.iso"</code></pre>
 
 생성된 결과 ISO의 SHA-256은 다음과 같아야 합니다.
 
-<code>e8565a7b35a939c9a0be653dc4c71fecaede95ee05bd29e98a5b75eba77a5cd8</code>
+<code>b3570b80856fcdfee512b06070c02bcedf0e82a6b7898a64e60ccca5b8170fa4</code>
 
 ### 왜 5GB 이상의 여유 공간이 필요한가요?
 
-패치 적용 후 ISO가 5GB 이상으로 커지는 것은 아닙니다. 결과 ISO는 원본과 거의 같은 **4,449,394,688 bytes**입니다. 다만 작업 중에는 원본 ISO, 약 1.93GB 패치, 새로 생성되는 결과 ISO와 임시 파일이 함께 필요할 수 있으므로 **최소 5GB 이상, 가능하면 10GB 이상의 여유 공간**을 권장합니다. FAT32 저장 장치는 4GB 제한 때문에 결과 ISO를 저장할 수 없습니다.
+패치 적용 후 ISO가 5GB 이상으로 커지는 것은 아닙니다. 결과 ISO는 원본과 거의 같은 **4,449,394,688 bytes**입니다. 다만 작업 중에는 원본 ISO, 약 1.8GB 패치, 새로 생성되는 결과 ISO와 임시 파일이 함께 필요할 수 있으므로 **최소 5GB 이상, 가능하면 10GB 이상의 여유 공간**을 권장합니다. FAT32 저장 장치는 4GB 제한 때문에 결과 ISO를 저장할 수 없습니다.
 
 ### 반영 범위
 
-- Disc 2 한국어화 최종 교체 항목 379개 재병합
-- 아이템 알림·공용 폰트·비행 선택지 및 전환 데이터 수정
-- GRM51~GRM69 동영상 자막과 GRM56 수정 반영
-- 90개 음성 이벤트와 997개 논리 자막 큐를 사용하는 외부 자막 렌더러
-- ISO9660/UDF 파일 주소·크기 정합성 검증
+- 12개 비행 지역 선택지·대화·전환 파라미터 정리
+- 바쿠라 촌락 비행 이벤트의 16비트 포인터 6개 수정
+- 비행 중 마을·지역 설명 42개의 압축 글리프 코드 복원
+- 기존 시나리오·아이템·전투·동영상 및 음성 이벤트 자막 데이터 유지
+- v1.0.0 대비 13개 파일 수정, 기존 파일 extent 유지
 
 ### 검증 상태
 
-- 379개 교체 파일 역추출 및 해시 검증 통과
-- 원본 파일 1,265개 전체 payload 대조 통과
-- 원본 파일 전체 ISO9660/UDF 주소·크기 대조 통과
-- Xdelta 적용 결과와 최종 ISO의 바이트 단위 일치 확인
-- 일부 비행 전환·이벤트 자막·GRM56 재생은 사용자 PCSX2 실기 확인이 남아 있습니다.
+- 릴리스 기록 기준 최종 ISO 1,266개 파일 전체 payload 검증 통과
+- ISO9660/UDF 파일 주소·크기 정합성 검증 통과
+- v1.0.0 대비 13개 변경 파일의 기존 extent 유지, 재배치 0건
+- Xdelta 적용 결과와 최종 ISO의 SHA-256 및 바이트 단위 일치 확인
+- 실제 PCSX2 재생 검증은 별도이며, 새 ISO로 cold boot 후 메모리카드 저장으로 확인하세요.
 
 ### 주의사항
 
@@ -104,7 +107,7 @@ Disc 1 패치와 분리해 관리하므로, Disc 2를 패치할 때는 반드시
 
 This repository distributes an unofficial Korean fan translation patch for the Japanese PlayStation 2 release of **Grandia III — Disc 2**. It provides an Xdelta difference patch and verification documents only; no original or patched ISO and no extracted game assets are distributed.
 
-Download the latest [Disc 2 release](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/releases/tag/disc2-20260914). Use only the matching Japanese Disc 2 source ISO and verify the SHA-256 values listed above. The output ISO remains approximately the same size as the source; extra free space is needed because the source, patch, output, and temporary files may coexist during patching.
+Download the latest [Disc 2 release](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/releases/tag/v1.1.0). Use only the matching Japanese Disc 2 source ISO and verify the SHA-256 values listed above. The output ISO remains approximately the same size as the source; extra free space is needed because the source, patch, output, and temporary files may coexist during patching.
 
 ---
 
@@ -112,13 +115,13 @@ Download the latest [Disc 2 release](https://github.com/Jungsik-won/Grandia3-KR-
 
 このリポジトリは、PlayStation 2版『グランディアIII』日本版 **Disc 2** を対象とした非公式韓国語ファン翻訳パッチを配布します。配布物はXdelta差分パッチと検証資料のみで、元ISO・パッチ済みISO・抽出ゲーム素材は含みません。
 
-最新版は [Disc 2 リリース](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/releases/tag/disc2-20260914) からダウンロードしてください。記載されたSHA-256と一致する日本版Disc 2の元ISOだけを使用し、適用前に元ISOをバックアップしてください。
+最新版は [Disc 2 リリース](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/releases/tag/v1.1.0) からダウンロードしてください。記載されたSHA-256と一致する日本版Disc 2の元ISOだけを使用し、適用前に元ISOをバックアップしてください。
 
 ---
 
 <div align="center">
 
-[⬅️ Disc 1 Repository](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-1) · [📦 Disc 2 Releases](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/releases) · [🐛 Issues](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disc-2/issues)
+[⬅️ Disc 1 Repository](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-1) · [📦 Disc 2 Releases](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/releases) · [🐛 Issues](https://github.com/Jungsik-won/Grandia3-KR-Translate-Disk-2/issues)
 
 **Grandia III Korean Translation Project**
 
